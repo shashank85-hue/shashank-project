@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    text-align: center;
+}
+
+header {
+    padding: 20px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+.buttons {
+    margin: 30px 0;
+}
+
+.buttons button {
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+    background: white;
+    color: #2a5298;
+    font-weight: bold;
+}
+
+.buttons button:hover {
+    background: #ffcc00;
+    color: black;
+}
+
+.roadmap {
+    display: none;
+    max-width: 800px;
+    margin: 20px auto;
+    text-align: left;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.roadmap h2 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #ffcc00;
+}
+
+.step {
+    margin: 15px 0;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.step:hover {
+    background: #ffcc00;
+    color: black;
+    transform: scale(1.03);
+}
+
+footer {
+    margin-top: 40px;
+    padding: 15px;
+    background: rgba(0, 0, 0, 0.3);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .roadmap {
+        width: 90%;
+    }
+}
